@@ -326,6 +326,7 @@ function fmtDE(iso) {
   };
 
   const REGION_FLAG_MAP = {
+    "Burgenland": "Flag_of_Burgenland.svg",
     // Für das Weinbaugebiet Dão ist hier die Landesflagge als Ersatz hinterlegt.
     "Dão": "Flag_of_Portugal.svg",
     "Apulien": "Flag_of_Apulia.svg",
@@ -383,6 +384,7 @@ function fmtDE(iso) {
     "Frankreich": ["Cognac"],
     "Italien": ["Apulien", "Venetien", "Emilia-Romagna"],
     "Portugal": ["Dão"],
+    "Österreich": ["Burgenland"],
     "USA": ["Kentucky", "Indiana", "Pennsylvania", "Washington"],
     "Australien": ["Victoria/ Melbourne"],
     "Neuseeland": ["Marlborough"],
