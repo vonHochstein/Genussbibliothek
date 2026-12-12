@@ -99,6 +99,11 @@ const WORLD_MAP_CONFIG = {
     statusLabel: "Finnland",
     entryCountries: ["Finnland"]
   },
+  "Island": {
+    selectors: ["#is", "g#is", "[id='is']", "[class~='is']", "[name='is']", "[inkscape\\:label='is']", "[title='Iceland']", "[aria-label='Iceland']"],
+    statusLabel: "Island",
+    entryCountries: ["Island"]
+  },
   "Schweiz": {
     selectors: ["#ch", "g#ch", "[id='ch']", "[class~='ch']", "[name='ch']", "[inkscape\\:label='ch']", "[title='Switzerland']", "[aria-label='Switzerland']"],
     focusViewBox: "470 175 90 70",

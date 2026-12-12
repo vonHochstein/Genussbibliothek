@@ -272,6 +272,7 @@ function fmtDE(iso) {
     "England": "Flag_of_England.svg",
     "Nordirland": "Flag_of_the_United_Kingdom.svg",
     "Irland": "Flag_of_Ireland.svg",
+    "Island": "Flag_of_Iceland.svg",
     "Frankreich": "Flag_of_France.svg",
     "Niederlande": "Flag_of_the_Netherlands.svg",
     "Belgien": "Flag_of_Belgium.svg",
